@@ -1,8 +1,9 @@
-# Dependências e build
-node_modules/
-dist/
+# Dependências, build e cobertura
+node_modules
+dist
+coverage
 
-# Variáveis locais (o .env tem só valores públicos e é versionado)
+# Variáveis locais (o .env tem só valores públicos e é versionado de propósito)
 *.local
 
 # Logs e sistema
