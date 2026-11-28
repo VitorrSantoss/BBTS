@@ -1,6 +1,9 @@
 {
+  "semi": false,
   "singleQuote": true,
+  "printWidth": 140,
   "trailingComma": "all",
-  "printWidth": 100,
-  "endOfLine": "auto"
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "tailwindStylesheet": "./src/styles/global.css",
+  "tailwindFunctions": ["cx"]
 }
